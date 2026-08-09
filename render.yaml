@@ -4,8 +4,8 @@ services:
     env: go
     region: oregon
     plan: free
-    buildCommand: go mod download && go build -o main .
-    startCommand: ./main
+    buildCommand: go mod tidy && go build -o app .
+    startCommand: ./app
     envVars:
       - key: PORT
         value: "8080"
